@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Minimal window theme for the Compose host activity.
+         AppCompat.DayNight.NoActionBar is available transitively and
+         gives us a themed window background + no action bar before
+         Compose draws. All actual theming is handled by MaterialTheme in code. -->
+    <style name="Theme.Qrn" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

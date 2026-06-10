@@ -1,0 +1,56 @@
+# -------------------------------------------------------
+# Gradle
+# -------------------------------------------------------
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# -------------------------------------------------------
+# Android / SDK
+# -------------------------------------------------------
+# Machine-specific SDK path — each developer sets their own
+local.properties
+# Build outputs
+*.apk
+*.aab
+*.ap_
+# Signing keystores — never commit private keys
+*.jks
+*.keystore
+# Profiler captures
+captures/
+# Heap dumps
+*.hprof
+
+# -------------------------------------------------------
+# Kotlin / KSP generated sources
+# -------------------------------------------------------
+app/build/generated/
+
+# -------------------------------------------------------
+# IntelliJ / Android Studio
+# -------------------------------------------------------
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/navEditor.xml
+.idea/*.iml
+*.iml
+
+# Keep .idea/.gitignore (already committed by Android Studio)
+!.idea/.gitignore
+
+# -------------------------------------------------------
+# macOS
+# -------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# -------------------------------------------------------
+# Project-specific
+# -------------------------------------------------------
+# Decision audit log is ephemeral session state, not source
+.decision-audit.jsonl
